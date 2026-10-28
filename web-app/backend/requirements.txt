@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32
+gunicorn>=23
+sqlalchemy>=2.0,<2.1
+psycopg[binary]>=3.2
+pydantic-settings>=2.5
+email-validator>=2.2
+pyjwt>=2.9
+argon2-cffi>=23.1
+slowapi>=0.1.9
+redis>=5
+joblib
+numpy
+# IMPORTANT: pin to the exact version that produced the .pkl files (run: python -c "import sklearn;print(sklearn.__version__)" in your training env)
+scikit-learn==1.8.0   # matches the version that produced your .pkl files
